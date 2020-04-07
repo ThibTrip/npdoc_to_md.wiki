@@ -12,7 +12,7 @@
 	does not change the behavior of the function.
 
 #### Raises
-<b><i>ValueError</i></b>  If destination is the same as source
+<b><i>ValueError</i></b>  If destination is the same as source and allow_same_path is False
 
 #### Examples
 ```python
