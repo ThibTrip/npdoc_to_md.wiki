@@ -9,5 +9,8 @@
 
 #### Examples
 ```python
-files, names = get_markdown_files_in_dir(".") # doctest: +SKIP
+files_and_names = get_markdown_files_in_dir(".") # doctest: +SKIP
+```
+```python
+{'/home/user/README.md':'README.md'}
 ```
