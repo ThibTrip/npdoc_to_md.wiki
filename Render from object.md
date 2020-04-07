@@ -1,0 +1,27 @@
+**<span style="color:purple">npdoc_to_md.render_md_from_obj_docstring</span>_(obj, obj_namespace, examples_md_flavor='python')_**
+
+
+#### Parameters
+* obj : <b><i>class, function, method</i></b> 
+* obj_namespace : <b><i>str</i></b>  Function namespace that should be used for the markdown.
+	You can also use your own aliases. For instance
+	pd.DataFrame instead of pandas.DataFrame.
+* examples_md_flavor : <b><i>str</i></b>  In which language/flavor to render example outputs.
+	See https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#code-and-syntax-highlighting
+	By default example outputs are encapsulated by \```python\```
+	to create a markdown Python code block. You can use any flavor
+	you please or the special flag "raw" which will be a code block
+	without flavor. If you choose "markdown" there is no encapsulation.
+
+#### Notes
+The parameter obj_namespace (e.g. pandas.DataFrame) would be optional
+if I was able to retrieve it automatically from the parameter obj but
+I am not sure this is always possible.
+
+#### Examples
+```python
+from pandas import Series
+from npdoc_to_md import render_md_from_obj_docstring
+
+md = render_md_from_obj_docstring(obj=Series, obj_namespace="pd.Series")
+```
