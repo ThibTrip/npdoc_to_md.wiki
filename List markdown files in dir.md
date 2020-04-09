@@ -1,6 +1,9 @@
 **<span style="color:purple">npdoc_to_md.get_markdown_files_in_dir</span>_(dir_path: str) -> dict_**
 
 
+Lists markdown files in a folder.
+
+
 #### Parameters
 * dir_path : <b><i>str</i></b> 
 

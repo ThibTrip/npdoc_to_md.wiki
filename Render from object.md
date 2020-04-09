@@ -1,6 +1,20 @@
 **<span style="color:purple">npdoc_to_md.render_md_from_obj_docstring</span>_(obj, obj_namespace, examples_md_flavor='python')_**
 
 
+Converts the docstring of an object (e.g. function, class, method)
+to a pretty markdown string.
+
+
+**IMPORTANT**
+
+1. The docstring must be a valid pandas/numpy style docstring! See the following resources:
+   * https://pandas.pydata.org/pandas-docs/stable/development/contributing_docstring.html#docstring
+   * https://numpydoc.readthedocs.io/en/latest/format.html
+2. Before any example in the docstring you can define the markdown flavor/language for its
+   output like this: {{LANGUAGE}} e.g. {{markdown}}, {{python}} or {{raw}} for no language
+   which creates a raw markdown code block.
+   When you do this, this overrides the parameter examples_md_flavor (see Parameters).
+
 #### Parameters
 * obj : <b><i>class, function, method</i></b> 
 * obj_namespace : <b><i>str</i></b>  Function namespace that should be used for the markdown.
