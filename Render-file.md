@@ -1,8 +1,7 @@
 **<span style="color:purple">npdoc_to_md.render_md_file</span>_(source, destination=None, allow_same_path=False)_**
 
 
-Renders a markdown file containing (or not) placeholders - see **docstring of
-npdoc_to_md.render_placeholder_string** !! - to automatically fetch and convert
+Renders a markdown file containing (or not) placeholders to automatically fetch and convert
 Python docstrings to pretty markdown.
 
 
