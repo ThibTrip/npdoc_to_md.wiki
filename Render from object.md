@@ -1,4 +1,4 @@
-**<span style="color:purple">npdoc_to_md.render_md_from_obj_docstring</span>_(obj, obj_namespace, examples_md_flavor='python')_**
+**<span style="color:purple">npdoc&#95;to&#95;md.render&#95;md&#95;from&#95;obj&#95;docstring</span>_(obj, obj_namespace, examples_md_flavor='python', remove_doctest_blanklines=True)_**
 
 
 Converts the docstring of an object (e.g. function, class, method)
@@ -26,6 +26,8 @@ to a pretty markdown string.
 	to create a markdown Python code block. You can use any flavor
 	you please or the special flag "raw" which will be a code block
 	without flavor. If you choose "markdown" there is no encapsulation.
+* remove_doctest_blanklines : <b><i>bool, default True</i></b>  If True, replaces "<BLANKLINE>" used for doctest with an empty string.
+	See https://docs.python.org/3.8/library/doctest.html#how-are-docstring-examples-recognized
 
 #### Notes
 The parameter obj_namespace (e.g. pandas.DataFrame) would be optional

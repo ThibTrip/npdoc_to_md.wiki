@@ -1,4 +1,4 @@
-**<span style="color:purple">npdoc_to_md.get_markdown_files_in_dir</span>_(dir_path: str) -> dict_**
+**<span style="color:purple">npdoc&#95;to&#95;md.get&#95;markdown&#95;files&#95;in&#95;dir</span>_(dir_path: str) -> dict_**
 
 
 Lists markdown files in a folder.
