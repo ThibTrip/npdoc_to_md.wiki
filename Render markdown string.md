@@ -13,14 +13,13 @@ Python docstrings to pretty markdown.
 ```python
 import pandas
 from npdoc_to_md import render_md_string
-
-md = \"""pandas is a very cool library!\n\n # Docstring of pd.Series.to_list\n\n{{"obj":"pandas.Series.to_list", "alias":"pd.Series.to_list"}}\""" # doctest: +SKIP
+md = ('pandas is a very cool library!\n\n # Docstring of pd.Series.to_list\n\n'
+      '{{"obj":"pandas.Series.to_list", "alias":"pd.Series.to_list", "ex_md_flavor":"markdown"}}') # doctest: +SKIP
 md_rendered = render_md_string(md) # doctest: +SKIP
 print(md_rendered) # doctest: +SKIP
 ```
-```python
+
 pandas is a very cool library!
-```
 
 # Docstring of pd.Series.to_list
 
