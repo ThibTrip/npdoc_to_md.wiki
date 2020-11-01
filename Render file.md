@@ -2,8 +2,9 @@
 
 
 Renders a markdown file containing (or not) placeholders - see **docstring of
-npdoc_to_md.render_placeholder_string** !! - to automatically fetch and convert
-Python docstrings to pretty markdown.
+npdoc_to_md.render_placeholder_string** or npdoc_to_md's GitHub wiki page
+"Render from object" - to automatically fetch and convert Python docstrings
+to pretty markdown.
 
 
 #### Parameters
